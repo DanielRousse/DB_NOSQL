@@ -1,0 +1,15 @@
+{
+    "nombre": "Jhon Wick",
+    "actor": "Keanu Revees",
+    "director": "Chad Stahelski",
+    "clasifcacion": "MPAA - R",
+    "pais de origen": "Estados Unidos de America",
+    "duracion": "101 minutos",
+    "fecha": "2014/10/24",
+    "promocion": [
+        {
+            "productora": "Thunder",
+            "sinopsis": "John Wick es un asesino a sueldo retirado que se ve obligado a volver al mundo criminal para vengarse de los gánsters que irrumpieron en su casa, robaron su auto clásico y mataron a su cachorro, el cual era el último regalo de su esposa recientemente fallecida."
+        }
+    ]
+}

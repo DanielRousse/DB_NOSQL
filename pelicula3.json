@@ -1,0 +1,15 @@
+{
+    "nombre": "Forest Gump",
+    "actor": "Tom Hanks",
+    "director": "Robert Zemeckis",
+    "clasifcacion": "MPAA - PG-13",
+    "pais de origen": "Estados Unidos de America",
+    "duracion": "142 minutos",
+    "fecha": "1994/07/06",
+    "promocion": [
+        {
+            "productora": "Paramount Pictures",
+            "sinopsis": "Forrest Gump cuenta la vida de un hombre bondadoso con una leve discapacidad intelectual. A través de su increíble optimismo y sin buscarlo, termina participando en los momentos históricos más importantes de Estados Unidos, mientras dedica su vida a buscar el amor de su infancia, Jenny."
+        }
+    ]
+}
